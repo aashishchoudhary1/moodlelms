@@ -1,0 +1,17 @@
+1:create database container using below command 
+
+docker run -d --name mysql -e MYSQL_ROOT_PASSWORD=pass123 -e MYSQL_DATABASE=moodle -p 3306:3306 mysql:8.4
+
+2: create folder called - moodlesetup
+
+3: get code from git and copy moodle folder in moodlesetup
+
+4:create folder called moodledata inside moodlesetup
+
+4:copy all files docker_compose.yaml,dockerfile,customphp.ini nginx.conf in moodlesetup
+
+5:replace config.php inside moodle folder
+
+6: run command docker_compose up inside moodlesetup
+
+7: once server up , type localhost:8080/
